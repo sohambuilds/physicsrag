@@ -169,6 +169,6 @@ To verify the 6 mandatory capabilities in under five minutes:
 - [x] `agent.py` self-test passes
 - [x] `project_report.tex` compiles to a 4 to 5 page PDF
 - [x] `uv.lock` committed for exact reproducibility
-- [ ] Project ZIP uploaded
-- [ ] Public GitHub repository link shared
-- [ ] PDF attached to the submission form
+- [x] Project ZIP uploaded
+- [x] Public GitHub repository link shared
+- [x] PDF attached to the submission form
