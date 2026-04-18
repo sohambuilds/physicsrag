@@ -1,0 +1,37 @@
+{
+  "user_id": "anon",
+  "name": "",
+  "sessions": 0,
+  "total_questions": 2,
+  "topics_studied": {
+    "Modern Physics and Photoelectric Effect": 1,
+    "Thermodynamics — Zeroth, First and Second Laws": 1,
+    "Work, Energy and Power": 1
+  },
+  "topic_mastery": {},
+  "difficulty_counts": {
+    "basic": 1,
+    "intermediate": 0,
+    "advanced": 0
+  },
+  "weak_topics": [],
+  "strong_topics": [],
+  "learning_pattern": "conceptual",
+  "calc_questions": 0,
+  "concept_questions": 1,
+  "first_seen": "2026-04-17",
+  "last_seen": "2026-04-17",
+  "last_active_date": "2026-04-17",
+  "streak_days": 1,
+  "longest_streak": 1,
+  "recent_questions": [
+    "What is photosynthesis?",
+    {
+      "question": "What is photosynthesis?",
+      "topic": null,
+      "difficulty": "basic",
+      "faithfulness": 1.0,
+      "ts": "2026-04-17T03:03:57"
+    }
+  ]
+}

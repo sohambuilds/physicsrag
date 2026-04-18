@@ -1,0 +1,76 @@
+{
+  "user_id": "arjun_test",
+  "name": "Arjun",
+  "sessions": 0,
+  "total_questions": 3,
+  "topics_studied": {
+    "Newton's Laws of Motion": 3,
+    "Gravitation and Orbital Mechanics": 3,
+    "Rotational Motion and Angular Momentum": 3
+  },
+  "topic_mastery": {
+    "Newton's Laws of Motion": {
+      "score": 0.982,
+      "samples": 3,
+      "last_faithfulness": 1.0,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-18T13:58:30"
+    },
+    "Gravitation and Orbital Mechanics": {
+      "score": 0.982,
+      "samples": 3,
+      "last_faithfulness": 1.0,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-18T13:58:30"
+    },
+    "Rotational Motion and Angular Momentum": {
+      "score": 0.982,
+      "samples": 3,
+      "last_faithfulness": 1.0,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-18T13:58:30"
+    }
+  },
+  "difficulty_counts": {
+    "basic": 3,
+    "intermediate": 0,
+    "advanced": 0
+  },
+  "weak_topics": [],
+  "strong_topics": [
+    "Newton's Laws of Motion",
+    "Gravitation and Orbital Mechanics",
+    "Rotational Motion and Angular Momentum"
+  ],
+  "learning_pattern": "conceptual",
+  "calc_questions": 0,
+  "concept_questions": 3,
+  "first_seen": "2026-04-18",
+  "last_seen": "2026-04-18",
+  "last_active_date": "2026-04-18",
+  "streak_days": 1,
+  "longest_streak": 1,
+  "recent_questions": [
+    {
+      "question": "My name is Arjun. What is Newton's second law?",
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "basic",
+      "faithfulness": 0.95,
+      "ts": "2026-04-18T13:56:57"
+    },
+    {
+      "question": "My name is Arjun. What is Newton's second law?",
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "basic",
+      "faithfulness": 1.0,
+      "ts": "2026-04-18T13:57:45"
+    },
+    {
+      "question": "My name is Arjun. What is Newton's second law?",
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "basic",
+      "faithfulness": 1.0,
+      "ts": "2026-04-18T13:58:30"
+    }
+  ]
+}

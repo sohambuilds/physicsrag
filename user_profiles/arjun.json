@@ -1,0 +1,135 @@
+{
+  "user_id": "arjun",
+  "name": "Arjun",
+  "sessions": 3,
+  "total_questions": 14,
+  "topics_studied": {
+    "Newton's Laws of Motion": 6,
+    "Gravitation and Orbital Mechanics": 3,
+    "Rotational Motion and Angular Momentum": 3,
+    "Work, Energy and Power": 3,
+    "Thermodynamics — Zeroth, First and Second Laws": 3,
+    "Electromagnetic Induction and Faraday's Law": 3,
+    "Current Electricity and Ohm's Law": 3,
+    "Electrostatics and Coulomb's Law": 3
+  },
+  "topic_mastery": {
+    "Newton's Laws of Motion": {
+      "score": 0.9,
+      "samples": 2,
+      "last_faithfulness": 0.9,
+      "last_difficulty": "intermediate",
+      "updated_at": "2026-04-17T03:03:50"
+    },
+    "Gravitation and Orbital Mechanics": {
+      "score": 0.9,
+      "samples": 1,
+      "last_faithfulness": 0.9,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-17T03:03:48"
+    },
+    "Rotational Motion and Angular Momentum": {
+      "score": 0.9,
+      "samples": 1,
+      "last_faithfulness": 0.9,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-17T03:03:48"
+    },
+    "Work, Energy and Power": {
+      "score": 0.9,
+      "samples": 1,
+      "last_faithfulness": 0.9,
+      "last_difficulty": "intermediate",
+      "updated_at": "2026-04-17T03:03:50"
+    },
+    "Thermodynamics — Zeroth, First and Second Laws": {
+      "score": 0.9,
+      "samples": 1,
+      "last_faithfulness": 0.9,
+      "last_difficulty": "intermediate",
+      "updated_at": "2026-04-17T03:03:50"
+    },
+    "Electromagnetic Induction and Faraday's Law": {
+      "score": 0.95,
+      "samples": 1,
+      "last_faithfulness": 0.95,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-17T03:03:55"
+    },
+    "Current Electricity and Ohm's Law": {
+      "score": 0.95,
+      "samples": 1,
+      "last_faithfulness": 0.95,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-17T03:03:55"
+    },
+    "Electrostatics and Coulomb's Law": {
+      "score": 0.95,
+      "samples": 1,
+      "last_faithfulness": 0.95,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-17T03:03:55"
+    }
+  },
+  "difficulty_counts": {
+    "basic": 3,
+    "intermediate": 2,
+    "advanced": 0
+  },
+  "weak_topics": [],
+  "strong_topics": [],
+  "learning_pattern": "conceptual",
+  "calc_questions": 3,
+  "concept_questions": 9,
+  "first_seen": "2026-04-17",
+  "last_seen": "2026-04-17",
+  "last_active_date": "2026-04-17",
+  "streak_days": 1,
+  "longest_streak": 1,
+  "recent_questions": [
+    "My name is Arjun. What is Newton's second law?",
+    "What is kinetic energy and how is it calculated?",
+    "Calculate the kinetic energy of a 5 kg object at 10 m/s",
+    "What is Faraday's law?",
+    "My name is Arjun. What is Newton's second law?",
+    "What is kinetic energy and how is it calculated?",
+    "Calculate the kinetic energy of a 5 kg object at 10 m/s",
+    "What is Faraday's law?",
+    "What did I tell you my name was?",
+    {
+      "question": "My name is Arjun. What is Newton's second law?",
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "basic",
+      "faithfulness": 0.9,
+      "ts": "2026-04-17T03:03:48"
+    },
+    {
+      "question": "What is kinetic energy and how is it calculated?",
+      "topic": "Work, Energy and Power",
+      "difficulty": "intermediate",
+      "faithfulness": 0.9,
+      "ts": "2026-04-17T03:03:50"
+    },
+    {
+      "question": "Calculate the kinetic energy of a 5 kg object at 10 m/s",
+      "topic": null,
+      "difficulty": "intermediate",
+      "faithfulness": 1.0,
+      "ts": "2026-04-17T03:03:52"
+    },
+    {
+      "question": "What is Faraday's law?",
+      "topic": "Electromagnetic Induction and Faraday's Law",
+      "difficulty": "basic",
+      "faithfulness": 0.95,
+      "ts": "2026-04-17T03:03:55"
+    },
+    {
+      "question": "What did I tell you my name was?",
+      "topic": null,
+      "difficulty": "basic",
+      "faithfulness": 1.0,
+      "ts": "2026-04-17T03:03:56"
+    }
+  ]
+}

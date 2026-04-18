@@ -1,0 +1,35 @@
+{
+  "user_id": "ravi",
+  "name": "Ravi",
+  "sessions": 1,
+  "total_questions": 7,
+  "topics_studied": {
+    "Newton's Laws of Motion": 3,
+    "Rotational Motion and Angular Momentum": 2,
+    "Thermodynamics — Zeroth, First and Second Laws": 2,
+    "Fluid Mechanics and Bernoulli's Theorem": 2,
+    "Work, Energy and Power": 1,
+    "Modern Physics and Photoelectric Effect": 2,
+    "Gravitation and Orbital Mechanics": 1,
+    "Wave Optics — Interference and Diffraction": 1,
+    "Simple Harmonic Motion": 1
+  },
+  "weak_topics": [],
+  "strong_topics": [
+    "Newton's Laws of Motion"
+  ],
+  "learning_pattern": "conceptual",
+  "calc_questions": 0,
+  "concept_questions": 5,
+  "first_seen": "2026-04-17",
+  "last_seen": "2026-04-17",
+  "recent_questions": [
+    "Explain the 3 laws of motion",
+    "give me the mathematical formulation of the laws of motion",
+    "my sister's name is rene",
+    "lets study work energy and power",
+    "what is my sister's name",
+    "lets study gravitation now.",
+    "lets study wave optics now"
+  ]
+}

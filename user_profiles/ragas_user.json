@@ -1,0 +1,128 @@
+{
+  "user_id": "ragas_user",
+  "name": "",
+  "sessions": 0,
+  "total_questions": 5,
+  "topics_studied": {
+    "Newton's Laws of Motion": 4,
+    "Rotational Motion and Angular Momentum": 2,
+    "Simple Harmonic Motion": 2,
+    "Work, Energy and Power": 1,
+    "Thermodynamics — Zeroth, First and Second Laws": 2,
+    "Electromagnetic Induction and Faraday's Law": 1,
+    "Current Electricity and Ohm's Law": 2,
+    "Electrostatics and Coulomb's Law": 1
+  },
+  "topic_mastery": {
+    "Newton's Laws of Motion": {
+      "score": 0.952,
+      "samples": 4,
+      "last_faithfulness": 0.94,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-18T13:59:03"
+    },
+    "Rotational Motion and Angular Momentum": {
+      "score": 0.976,
+      "samples": 2,
+      "last_faithfulness": 0.94,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-18T13:59:03"
+    },
+    "Simple Harmonic Motion": {
+      "score": 0.976,
+      "samples": 2,
+      "last_faithfulness": 0.94,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-18T13:59:03"
+    },
+    "Work, Energy and Power": {
+      "score": 1.0,
+      "samples": 1,
+      "last_faithfulness": 1.0,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-18T13:58:57"
+    },
+    "Thermodynamics — Zeroth, First and Second Laws": {
+      "score": 0.96,
+      "samples": 2,
+      "last_faithfulness": 0.9,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-18T13:59:01"
+    },
+    "Electromagnetic Induction and Faraday's Law": {
+      "score": 0.9,
+      "samples": 1,
+      "last_faithfulness": 0.9,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-18T13:58:59"
+    },
+    "Current Electricity and Ohm's Law": {
+      "score": 0.9,
+      "samples": 2,
+      "last_faithfulness": 0.9,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-18T13:59:01"
+    },
+    "Electrostatics and Coulomb's Law": {
+      "score": 0.9,
+      "samples": 1,
+      "last_faithfulness": 0.9,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-18T13:58:59"
+    }
+  },
+  "difficulty_counts": {
+    "basic": 5,
+    "intermediate": 0,
+    "advanced": 0
+  },
+  "weak_topics": [],
+  "strong_topics": [
+    "Newton's Laws of Motion"
+  ],
+  "learning_pattern": "conceptual",
+  "calc_questions": 0,
+  "concept_questions": 5,
+  "first_seen": "2026-04-18",
+  "last_seen": "2026-04-18",
+  "last_active_date": "2026-04-18",
+  "streak_days": 1,
+  "longest_streak": 1,
+  "recent_questions": [
+    {
+      "question": "State Newton's second law of motion.",
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "basic",
+      "faithfulness": 1.0,
+      "ts": "2026-04-18T13:58:55"
+    },
+    {
+      "question": "What is the formula for kinetic energy?",
+      "topic": "Work, Energy and Power",
+      "difficulty": "basic",
+      "faithfulness": 1.0,
+      "ts": "2026-04-18T13:58:57"
+    },
+    {
+      "question": "State Faraday's law of electromagnetic induction.",
+      "topic": "Electromagnetic Induction and Faraday's Law",
+      "difficulty": "basic",
+      "faithfulness": 0.9,
+      "ts": "2026-04-18T13:58:59"
+    },
+    {
+      "question": "What does the second law of thermodynamics state?",
+      "topic": "Thermodynamics — Zeroth, First and Second Laws",
+      "difficulty": "basic",
+      "faithfulness": 0.9,
+      "ts": "2026-04-18T13:59:01"
+    },
+    {
+      "question": "Define simple harmonic motion.",
+      "topic": "Simple Harmonic Motion",
+      "difficulty": "basic",
+      "faithfulness": 0.94,
+      "ts": "2026-04-18T13:59:03"
+    }
+  ]
+}

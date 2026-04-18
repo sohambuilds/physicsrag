@@ -1,0 +1,98 @@
+{
+  "user_id": "samuel",
+  "name": "Samuel",
+  "sessions": 4,
+  "total_questions": 3,
+  "topics_studied": {
+    "Newton's Laws of Motion": 2,
+    "Fluid Mechanics and Bernoulli's Theorem": 3,
+    "Rotational Motion and Angular Momentum": 1,
+    "Simple Harmonic Motion": 1,
+    "Current Electricity and Ohm's Law": 1,
+    "Gravitation and Orbital Mechanics": 1
+  },
+  "topic_mastery": {
+    "Newton's Laws of Motion": {
+      "score": 0.89,
+      "samples": 2,
+      "last_faithfulness": 0.95,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-17T03:32:48"
+    },
+    "Fluid Mechanics and Bernoulli's Theorem": {
+      "score": 0.854,
+      "samples": 3,
+      "last_faithfulness": 0.95,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-17T03:32:48"
+    },
+    "Rotational Motion and Angular Momentum": {
+      "score": 0.85,
+      "samples": 1,
+      "last_faithfulness": 0.85,
+      "last_difficulty": "intermediate",
+      "updated_at": "2026-04-17T03:13:24"
+    },
+    "Simple Harmonic Motion": {
+      "score": 0.7,
+      "samples": 1,
+      "last_faithfulness": 0.7,
+      "last_difficulty": "intermediate",
+      "updated_at": "2026-04-17T03:14:55"
+    },
+    "Current Electricity and Ohm's Law": {
+      "score": 0.7,
+      "samples": 1,
+      "last_faithfulness": 0.7,
+      "last_difficulty": "intermediate",
+      "updated_at": "2026-04-17T03:14:55"
+    },
+    "Gravitation and Orbital Mechanics": {
+      "score": 0.95,
+      "samples": 1,
+      "last_faithfulness": 0.95,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-17T03:32:48"
+    }
+  },
+  "difficulty_counts": {
+    "basic": 1,
+    "intermediate": 2,
+    "advanced": 0
+  },
+  "weak_topics": [],
+  "strong_topics": [
+    "Fluid Mechanics and Bernoulli's Theorem"
+  ],
+  "learning_pattern": "conceptual",
+  "calc_questions": 0,
+  "concept_questions": 3,
+  "first_seen": "2026-04-17",
+  "last_seen": "2026-04-17",
+  "last_active_date": "2026-04-17",
+  "streak_days": 1,
+  "longest_streak": 1,
+  "recent_questions": [
+    {
+      "question": "Hey, lets cover newton's laws of motion and practice some numericals on it.",
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "intermediate",
+      "faithfulness": 0.85,
+      "ts": "2026-04-17T03:13:24"
+    },
+    {
+      "question": "give me the hardest possible numericals from this topic.",
+      "topic": "Fluid Mechanics and Bernoulli's Theorem",
+      "difficulty": "intermediate",
+      "faithfulness": 0.7,
+      "ts": "2026-04-17T03:14:55"
+    },
+    {
+      "question": "lets discuss gravitation. ",
+      "topic": "Gravitation and Orbital Mechanics",
+      "difficulty": "basic",
+      "faithfulness": 0.95,
+      "ts": "2026-04-17T03:32:48"
+    }
+  ]
+}

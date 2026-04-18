@@ -1,0 +1,24 @@
+{
+  "user_id": "myer",
+  "name": "Myer",
+  "sessions": 1,
+  "total_questions": 0,
+  "topics_studied": {},
+  "topic_mastery": {},
+  "difficulty_counts": {
+    "basic": 0,
+    "intermediate": 0,
+    "advanced": 0
+  },
+  "weak_topics": [],
+  "strong_topics": [],
+  "learning_pattern": "unknown",
+  "calc_questions": 0,
+  "concept_questions": 0,
+  "first_seen": "2026-04-17",
+  "last_seen": "2026-04-17",
+  "last_active_date": "",
+  "streak_days": 0,
+  "longest_streak": 0,
+  "recent_questions": []
+}

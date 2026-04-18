@@ -1,0 +1,107 @@
+{
+  "user_id": "soham",
+  "name": "Soham",
+  "sessions": 5,
+  "total_questions": 7,
+  "topics_studied": {
+    "Newton's Laws of Motion": 2,
+    "Fluid Mechanics and Bernoulli's Theorem": 1,
+    "Rotational Motion and Angular Momentum": 2,
+    "Wave Optics — Interference and Diffraction": 1,
+    "Modern Physics and Photoelectric Effect": 1,
+    "Simple Harmonic Motion": 1,
+    "Gravitation and Orbital Mechanics": 1
+  },
+  "topic_mastery": {
+    "Wave Optics — Interference and Diffraction": {
+      "score": 0.98,
+      "samples": 1,
+      "last_faithfulness": 0.98,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-17T03:22:16"
+    },
+    "Modern Physics and Photoelectric Effect": {
+      "score": 0.98,
+      "samples": 1,
+      "last_faithfulness": 0.98,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-17T03:22:16"
+    },
+    "Simple Harmonic Motion": {
+      "score": 0.98,
+      "samples": 1,
+      "last_faithfulness": 0.98,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-17T03:22:16"
+    },
+    "Newton's Laws of Motion": {
+      "score": 0.95,
+      "samples": 1,
+      "last_faithfulness": 0.95,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-18T14:43:39"
+    },
+    "Rotational Motion and Angular Momentum": {
+      "score": 0.95,
+      "samples": 1,
+      "last_faithfulness": 0.95,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-18T14:43:39"
+    },
+    "Gravitation and Orbital Mechanics": {
+      "score": 0.95,
+      "samples": 1,
+      "last_faithfulness": 0.95,
+      "last_difficulty": "basic",
+      "updated_at": "2026-04-18T14:43:39"
+    }
+  },
+  "difficulty_counts": {
+    "basic": 3,
+    "intermediate": 1,
+    "advanced": 0
+  },
+  "weak_topics": [],
+  "strong_topics": [],
+  "learning_pattern": "conceptual",
+  "calc_questions": 1,
+  "concept_questions": 3,
+  "first_seen": "2026-04-17",
+  "last_seen": "2026-04-18",
+  "last_active_date": "2026-04-18",
+  "streak_days": 2,
+  "longest_streak": 2,
+  "recent_questions": [
+    "yo! what's my name",
+    "lets study newton's laws of motion",
+    "what have i studied so far",
+    {
+      "question": "im a fan of the rapper grand cherokee",
+      "topic": null,
+      "difficulty": "basic",
+      "faithfulness": 1.0,
+      "ts": "2026-04-17T03:21:54"
+    },
+    {
+      "question": "lets discuss wave optics",
+      "topic": "Wave Optics — Interference and Diffraction",
+      "difficulty": "basic",
+      "faithfulness": 0.98,
+      "ts": "2026-04-17T03:22:16"
+    },
+    {
+      "question": "explain to me newton's second law of motion",
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "basic",
+      "faithfulness": 0.95,
+      "ts": "2026-04-18T14:43:39"
+    },
+    {
+      "question": "find the kinetic energy of 5kg at 10m/s",
+      "topic": null,
+      "difficulty": "intermediate",
+      "faithfulness": 1.0,
+      "ts": "2026-04-18T14:45:41"
+    }
+  ]
+}

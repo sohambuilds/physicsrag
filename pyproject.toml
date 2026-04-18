@@ -1,0 +1,20 @@
+[project]
+name = "physics-study-buddy"
+version = "0.1.0"
+description = "B.Tech Physics Study Buddy — LangGraph RAG Agent"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langgraph>=0.2.0",
+    "langchain-groq>=0.2.0",
+    "langchain-core>=0.3.0",
+    "chromadb>=0.5.0",
+    "sentence-transformers>=3.0.0",
+    "streamlit>=1.39.0",
+    "python-dotenv>=1.0.0",
+    "torchvision>=0.26.0",
+    "openai>=2.32.0",
+    "ragas>=0.3.1",
+    "datasets>=4.8.4",
+    "grandalf>=0.8",
+]
